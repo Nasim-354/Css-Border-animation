@@ -1,0 +1,58 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    color:#fff;
+    background-color:#000;
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    min-height:100vh;
+}
+
+div{
+    background-color:#1b1a19;
+    width:250px;
+    height:350px;  
+    border-radius:3px;
+    display:flex;
+    justify-content:center;
+    align-items:center;  
+    overflow:hidden;
+    position: relative;
+}
+div::before{
+    content:"";
+    width:150px;
+    height:500px;
+    background:#ffffff;
+    position:absolute;
+    animation:rotate 5s linear infinite;
+}
+div::after{
+    content:'';
+    width:240px;
+    height:340px;
+    background-color: #000;
+    position:absolute;
+    border-radius:3px;
+    background-image:url('imge/IMG-20230523-WA0006.jpg');
+    background-position: center;
+    background-size: cover;
+}
+h1{
+    text-transform:uppercase;
+    font-style:normal;
+    z-index:3;
+    color: #00ff5e;
+}
+@keyframes rotate{
+    form{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
